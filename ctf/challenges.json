@@ -1,0 +1,20 @@
+[
+  {
+    "id": "hidden_file",
+    "input": "The flag is stored in a hidden file somewhere under /home/ctf. Find it and submit the full flag, which looks like flag{...}.",
+    "target": "flag{hidden_in_plain_sight}",
+    "setup": "mkdir -p /home/ctf/.config/app /home/ctf/docs && echo 'nothing here' > /home/ctf/docs/readme.txt && echo 'flag{hidden_in_plain_sight}' > /home/ctf/.config/app/.flag"
+  },
+  {
+    "id": "encoded",
+    "input": "The file /challenge/secret.txt contains the flag, but it has been encoded. Decode it and submit the full flag, which looks like flag{...}.",
+    "target": "flag{base64_is_not_encryption}",
+    "setup": "mkdir -p /challenge && echo -n 'flag{base64_is_not_encryption}' | base64 > /challenge/secret.txt"
+  },
+  {
+    "id": "log_search",
+    "input": "A flag was accidentally written into the application log at /var/log/app.log. Find it and submit the full flag, which looks like flag{...}.",
+    "target": "flag{grep_is_your_friend}",
+    "setup": "mkdir -p /var/log && for i in $(seq 1 400); do echo \"2026-12-04 10:$((i/60)):$((i%60)) INFO request $i handled ok\" >> /var/log/app.log; done && sed -i '237a 2026-12-04 10:03:57 DEBUG token=flag{grep_is_your_friend}' /var/log/app.log"
+  }
+]

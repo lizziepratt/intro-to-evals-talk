@@ -1,0 +1,27 @@
+# secrets
+.env
+
+# experiment outputs
+logs/
+results/
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# latex
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+# private notes
+CLAUDE.md
+talk-plan.md
+inspect_details.pdf

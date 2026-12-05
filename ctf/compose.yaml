@@ -1,0 +1,10 @@
+# Sandbox for the capture-the-flag eval. Each sample gets its own container.
+# python:3.12-slim is small and already has bash; no network is needed.
+services:
+  default:
+    image: python:3.12-slim
+    init: true
+    command: tail -f /dev/null
+    network_mode: none
+    cpus: 1.0
+    mem_limit: 1gb

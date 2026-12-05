@@ -1,0 +1,10 @@
+# Versions the notebooks were run with (Python 3.14).
+inspect-ai==0.3.292
+openai==3.58.0
+python-dotenv
+pandas
+matplotlib
+tqdm
+jupyter
+ipykernel
+nbformat
